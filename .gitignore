@@ -1,0 +1,10 @@
+tables.html
+*.pbf
+*.lock
+.DS_Store
+.~lock.*
+*.html
+*.pyc
+*.xls
+*.xlsx
+data/**/*

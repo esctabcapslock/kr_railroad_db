@@ -1,0 +1,21 @@
+[project]
+name = "kr-railroad-db"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "folium>=0.20.0",
+    "httpx>=0.28.1",
+    "matplotlib>=3.10.8",
+    "networkx>=3.6.1",
+    "openpyxl>=3.1.5",
+    "osmium>=4.3.0",
+    "pandas>=3.0.1",
+    "pyproj>=3.7.2",
+    "scipy>=1.17.1",
+    "selectolax>=0.4.7",
+    "shapely>=2.1.2",
+    "tqdm>=4.67.3",
+    "xlrd>=2.0.2",
+]
